@@ -50,6 +50,12 @@ curl -X POST http://localhost:8080/api/obras \
   -d '{"nombre":"Local de la Plaza","cliente":"Ana Gil","direccion":"Pl. Mayor 3","ciudad":"Madrid"}'
 ```
 
+## Documentación
+
+Descripción más detallada, diagrama entidad-relación y guía de
+configuración de la base de datos en pgAdmin:
+[`docs/documentacion.md`](docs/documentacion.md).
+
 ## Modelo de datos 
 
 Entidades JPA en `src/main/java/com/presgo/backend/model`:
